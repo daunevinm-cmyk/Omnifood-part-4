@@ -1,0 +1,194 @@
+/* Buttons */
+.btn-full, .btn-ghost{
+    display: inline-block;
+    padding: 10px 30px;
+    font-weight: 300;
+    text-decoration: none;
+    border-radius: 200px;
+    transition: background-color 0.2s, border 0.2s, color 0.2s;
+}
+
+.btn-full{
+    background-color: #e67e22;
+    border: 1px solid #e67e27;
+    color: #fff;
+    margin-right: 15px
+}
+
+.btn-ghost {
+    border: 1px solid #e67e27;
+    color: #e67e27;
+}
+
+.btn-full:hover, .btn-full:active {
+    border: 1px solid #e67e27;
+ }
+
+.btn-ghost:hover, .btn-ghost:active {
+    border: 1px solid #e67e27;
+    color: #fff;
+}
+/* Heading */
+ h1, h2, h3 {
+    font-weight: 300;
+    text-transform: uppercase;  
+ }
+
+ h2 {
+    font-size: 180%;
+   word-spacing: 2px;
+   text-align: center;
+   margin-bottom: 30px;
+   letter-spacing: 1px;
+ }
+ 
+ h3 {
+   font-size: 110%;
+   margin-bottom: 15px;
+}
+
+h1{
+    font-size: 110%;
+    margin-bottom: 15px;
+}
+
+h2:after {
+    display: block;
+    height: 2px;
+    background-color: #e67622;
+    content: " ";
+    width: 100px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+/* Meal Plan */
+.row {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.sectionplans {
+    background-color: #f4f4f4;
+}
+.planbox {
+    background-color: #fff;
+    border-radius: 5px;
+    width: 90%;
+    margin-left: 5%;
+    box-shadow: 0 2px 2px #efefef;
+}
+
+.planbox div{
+    padding: 15px;
+    border-bottom: 1px solid #efefef;
+}
+
+.planbox div:first-child{
+    background-color: #fcfcfc;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.planbox div:last-child {
+    text-align: center;
+    border: 0;
+}
+
+.planprice {
+    font-size: 300%;
+    margin-bottom: 10px;
+    font-weight: 100;
+    color: #e67e22;
+}
+
+.planprice span {
+    font-size: 30%;
+    font-weight: 300;
+}
+
+.planprice-me {
+    font-size: 80%;
+}
+
+.planbox ul {
+    list-style: none;
+}
+
+.planbox ul li {
+    padding: 5px 0;
+}
+
+.column1 img{
+    width: 25px;
+    height: 25px;
+    border: 2px solid black;
+    border-radius: 100%;
+    float: left;
+}
+
+.column1{
+    margin-left: 50px;
+    margin-right: 75px; 
+    min-height: 400px;
+    max-height: 400px; 
+    min-width: 400px;
+    max-width: 400px;
+    color: white;
+} 
+
+.column2 img{
+    width: 25px;
+    height: 25px;
+    border: 2px solid black;
+    border-radius: 100%;
+    float: left;
+}
+
+.column2{
+    margin-right: 75px; 
+    min-height: 400px;
+    max-height: 400px; 
+    min-width: 400px;
+    max-width: 400px;
+    color: white;
+}
+
+.columns{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.column3 img{
+    width: 25px;
+    height: 25px;
+    border: 2px solid black;
+    border-radius: 100%;
+    float: left;
+}
+
+.column3{
+    
+    margin-right: 50px; 
+    min-height: 400px;
+    max-height: 400px; 
+    min-width: 400px;
+    max-width: 400px;
+    color: white;
+} 
+
+.header{
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 75px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+body{
+    background-image: url(foodphotos/back-customers.jpg);
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    background-size: cover;
+}
